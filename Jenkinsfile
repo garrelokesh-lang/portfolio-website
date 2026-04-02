@@ -23,8 +23,8 @@ pipeline {
         stage('Deploy') {
             steps {
                 sh '''
-                sudo rm -rf /var/www/html/*
-                sudo cp -r * /var/www/html/
+                mkdir -p /tmp/website
+                cp -r * /tmp/website/
                 '''
             }
         }
